@@ -10,13 +10,13 @@ Updated: 2026-12-28 | Current phase: 0 | Version: 0.0.0
 
 ## Pending in this phase
 
-- [ ] Fresh clone passes on the owner's laptop by following only the README
-- [ ] Break the test on a branch and confirm that GitHub turns red
+- [x] Fresh clone passes on the owner's laptop by following only the README
+- [x] Break the test on a branch and confirm that GitHub turns red
 - [ ] Owner can explain every file in the repository
 
 ## Next step
 
-Clone the repository on the laptop and run the README commands.
+Explain every file in the repository, then start Phase 1: read OpenLine Claim Graph.
 
 ## Bugs
 
