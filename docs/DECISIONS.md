@@ -19,11 +19,12 @@ The newest entry wins if two disagree.
 ## Template for new decisions
 
 ```
-## D-012: Title
-Date:
-Status: accepted / replaced by D-xxx
-Situation: What forced a decision
-Decision: What was chosen
-Alternatives: What was rejected and why
-Consequences: What becomes easier or harder
+## D-012: Focus on link recovery
+
+Date: 2026-12-28
+Status: accepted
+Situation: OpenLine already keeps claims that have other support, but needs an accepted graph. CLAIM-GRAPH links text by shared words and publishes no accuracy that we found. FreshCtx needs dependencies declared in code.
+Decision: ORIGIN's main contribution is recovering links from ordinary text, with measured accuracy.
+Alternatives: Presenting the impact engine as the new part. Rejected because OpenLine already does this.
+Consequences: Phases 2 and 13 matter most.
 ```
