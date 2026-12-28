@@ -1,0 +1,31 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Secrets
+.env
+
+# Local data (eval/data is NOT ignored: it holds the labelled packs)
+/data/
+/backend/data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Frontend (Phase 11)
+node_modules/
+
+# Editors and systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
