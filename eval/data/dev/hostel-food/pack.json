@@ -1,0 +1,39 @@
+{
+  "id": "hostel-food",
+  "author": "B. Praveen Reddy",
+  "licence": "MIT",
+  "written_how": "Fictional. Sentences drafted with AI help, links decided by the author.",
+  "documents": [
+    {"id": "S1", "stage": 0, "title": "Hostel student survey (fictional)", "text": "Seven in ten students said they are bored of hostel meals. 65% go without at least one meal a week because the food is bad."},
+    {"id": "S2", "stage": 0, "title": "Mess inspection (fictional)", "text": "The mess served idli on four mornings out of seven. Food complaints in the register doubled during the semester."},
+    {"id": "S3", "stage": 0, "title": "Student feedback report (fictional)", "text": "Many asked for egg and chicken dishes, and for less oily cooking. Diners described sticky tables and unwashed plates."},
+    {"id": "D", "stage": 1, "title": "Summary", "text": "Residents are unhappy that the menu hardly changes. Bad cooking makes some residents miss meals. They want lighter food and a cleaner place to eat."},
+    {"id": "E", "stage": 2, "title": "Report to the college", "text": "The college should rotate dishes from week to week. Management should improve the cooking. The kitchen should serve lighter food and more meat dishes. The dining hall should be checked for cleanliness every week. Dinner should start at 8 pm. Ingredients should be checked on arrival."}
+  ],
+  "claims": [
+    {"id": "S1.1", "doc": "S1", "text": "Seven in ten students said they are bored of hostel meals."},
+    {"id": "S1.2", "doc": "S1", "text": "65% go without at least one meal a week because the food is bad."},
+    {"id": "S2.1", "doc": "S2", "text": "The mess served idli on four mornings out of seven."},
+    {"id": "S2.2", "doc": "S2", "text": "Food complaints in the register doubled during the semester."},
+    {"id": "S3.1", "doc": "S3", "text": "Many asked for egg and chicken dishes, and for less oily cooking."},
+    {"id": "S3.2", "doc": "S3", "text": "Diners described sticky tables and unwashed plates."},
+    {"id": "D.1", "doc": "D", "text": "Residents are unhappy that the menu hardly changes."},
+    {"id": "D.2", "doc": "D", "text": "Bad cooking makes some residents miss meals."},
+    {"id": "D.3", "doc": "D", "text": "They want lighter food and a cleaner place to eat."},
+    {"id": "E.1", "doc": "E", "text": "The college should rotate dishes from week to week."},
+    {"id": "E.2", "doc": "E", "text": "Management should improve the cooking."},
+    {"id": "E.3", "doc": "E", "text": "The kitchen should serve lighter food and more meat dishes."},
+    {"id": "E.4", "doc": "E", "text": "The dining hall should be checked for cleanliness every week."},
+    {"id": "E.5", "doc": "E", "text": "Dinner should start at 8 pm."},
+    {"id": "E.6", "doc": "E", "text": "Ingredients should be checked on arrival."}
+  ],
+  "support_groups": [
+     {"claim": "D.1", "premises": ["S1.1", "S2.1"]},
+    {"claim": "D.2", "premises": ["S1.2"]},
+    {"claim": "D.3", "premises": ["S3.1", "S3.2"]},
+    {"claim": "E.1", "premises": ["D.1"]},
+    {"claim": "E.2", "premises": ["D.2"]},
+    {"claim": "E.3", "premises": ["S3.1"]},
+    {"claim": "E.4", "premises": ["D.3"]}
+  ]
+}
