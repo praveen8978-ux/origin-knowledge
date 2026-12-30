@@ -6,7 +6,7 @@ Reports cite sources, but nothing tells you when a source is later corrected or
 retracted. ORIGIN aims to work out which sentences depend on which sources, then
 show what still stands after a source changes.
 
-**Status:** Phase 0 (setup). Nothing usable yet.
+**Status:** Phase 1 (test packs and labelled links). Nothing usable yet.
 
 ## Set up
 
