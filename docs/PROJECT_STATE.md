@@ -12,14 +12,14 @@ Updated: 2026-12-30 | Current phase: 1 | Version: 0.0.0
 - [x] Rival review written: D-012 in [DECISIONS.md](DECISIONS.md)
 - [x] Pack checker written: `eval/check_packs.py`
 - [x] Pack 1, `hostel-food`: the checker reports 1 pack, 9 links, 0 errors (2026-12-30)
+- [x] Pack 2, `campus-wifi`: 21 links. The checker reports 2 packs, 30 links, 0 errors (2026-12-30)
 
 ## Pending in this phase
 
-Goal: at least 6 packs and 100 links, all labelled by the owner. Now: 1 pack, 9 links.
+Goal: at least 6 packs and 100 links, all labelled by the owner. Now: 2 packs, 30 links.
 
-- [ ] Pack 2: 4 sources, one of them copied, at least 3 "or" links, 2 "and" links and one claim with no support
-- [ ] At least 4 more packs
-- [ ] Label guide: `eval/label_guide.md`
+- [ ] At least 4 more packs, with about 18 links each
+- [ ] Label guide: `eval/label_guide.md`. Include two rules from pack 2: a comparison needs evidence of both sides, and a problem can support a recommendation that addresses it
 - [ ] Second person labels some packs without seeing the owner's answers, then measure agreement
 - [ ] One change event per pack, with the expected status of every claim
 
@@ -29,7 +29,7 @@ Still open from Phase 0:
 
 ## Next step
 
-Write the four sources for pack 2.
+Write the label guide.
 
 ## Bugs
 
