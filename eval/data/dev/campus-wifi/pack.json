@@ -51,5 +51,15 @@
     {"claim": "E.3", "premises": ["D.3", "D.4"]},
     {"claim": "E.4", "premises": ["D.3"]},
     {"claim": "E.5", "premises": ["D.5"]}
+  ],
+  "events": [
+    {"id": "retract-S1", "kind": "retracted", "doc": "S1", "expected": {
+      "S1.1": "unsupported", "S1.2": "unsupported", "S1.3": "unsupported",
+      "S2.1": "unaffected", "S2.2": "unaffected", "S2.3": "unaffected",
+      "S3.1": "unsupported",
+      "S4.1": "unaffected", "S4.2": "unaffected", "S4.3": "unaffected",
+      "D.1": "weakened", "D.2": "unsupported", "D.3": "unaffected", "D.4": "weakened", "D.5": "unaffected",
+      "E.1": "weakened", "E.2": "unaffected", "E.3": "unaffected", "E.4": "unaffected", "E.5": "unaffected", "E.6": "untraced"
+    }}
   ]
 }

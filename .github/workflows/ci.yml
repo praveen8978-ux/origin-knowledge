@@ -25,3 +25,4 @@ jobs:
       - run: ruff check .
       - run: ruff format --check .
       - run: pytest
+      - run: python ../eval/check_packs.py

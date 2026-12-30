@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 
 PACKS = Path(__file__).parent / "data" / "dev"
+STATUSES = {"unaffected", "weakened", "unsupported", "untraced", "needs_review"}
 
 
 def check(pack):
@@ -24,6 +25,17 @@ def check(pack):
         for i in [g["claim"], *g["premises"]]:
             if i not in claim_ids:
                 errors.append(f"{i}: unknown ID")
+
+    for e in pack.get("events", []):
+        if e["doc"] not in texts:
+            errors.append(f"{e['id']}: unknown document {e['doc']}")
+        for i, status in e["expected"].items():
+            if i not in claim_ids:
+                errors.append(f"{e['id']}: unknown ID {i}")
+            if status not in STATUSES:
+                errors.append(f"{e['id']}: {i} has invalid status {status!r}")
+        for i in sorted(claim_ids - e["expected"].keys()):
+            errors.append(f"{e['id']}: no expected status for {i}")
     return errors
 
 

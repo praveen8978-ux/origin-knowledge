@@ -32,7 +32,7 @@ python3 -m venv .venv
 .venv/bin/python -m pytest
 ```
 
-You should see `1 passed`.
+All tests should pass.
 
 ## Project notes
 

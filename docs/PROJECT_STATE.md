@@ -13,15 +13,16 @@ Updated: 2026-12-30 | Current phase: 1 | Version: 0.0.0
 - [x] Pack checker written: `eval/check_packs.py`
 - [x] Pack 1, `hostel-food`: the checker reports 1 pack, 9 links, 0 errors (2026-12-30)
 - [x] Pack 2, `campus-wifi`: 21 links. The checker reports 2 packs, 30 links, 0 errors (2026-12-30)
+- [x] Label guide written: `eval/label_guide.md`
+- [x] S1 retraction saved as an event in packs 1 and 2, with a status for every claim. `check_packs.py` checks events, with 5 tests
 
 ## Pending in this phase
 
 Goal: at least 6 packs and 100 links, all labelled by the owner. Now: 2 packs, 30 links.
 
 - [ ] At least 4 more packs, with about 18 links each
-- [ ] Label guide: `eval/label_guide.md`. Include two rules from pack 2: a comparison needs evidence of both sides, and a problem can support a recommendation that addresses it
-- [ ] Second person labels some packs without seeing the owner's answers, then measure agreement
-- [ ] One change event per pack, with the expected status of every claim
+- [ ] Second person labels two later packs, not packs 1 or 2 because the guide shows their answers, without seeing the owner's answers, then measure agreement
+- [ ] One change event for each remaining pack, with the expected status of every claim
 
 Still open from Phase 0:
 
@@ -29,7 +30,7 @@ Still open from Phase 0:
 
 ## Next step
 
-Write the label guide.
+Write the four sources for pack 3.
 
 ## Bugs
 
